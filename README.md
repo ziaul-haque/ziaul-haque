@@ -10,6 +10,7 @@ I partner with engineering teams to modernize legacy platforms into scalable, cl
 - **Enterprise Integrations & Data:** Designing mission-critical integrations across PMS, CRM, trading, and analytics ecosystems, along with enterprise ETL and event-driven pipelines.
 - **Technical Leadership:** Guiding cross-functional engineering teams (up to 18 developers + QA) on architecture standards, system design, and delivery execution.
 - **Agentic AI Workflows:** Exploring and integrating Agentic AI engineering workflows using **Microsoft Semantic Kernel**, **Microsoft Agent Framework**, and **AWS Bedrock**.
+- **Architecture notes:** [ADRs and design notes](https://github.com/ziaul-haque/architecture-notes) on strangler fig migration, Docker and Traefik, with a runnable demo.
 
 ---
 
